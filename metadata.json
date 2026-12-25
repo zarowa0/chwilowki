@@ -1,6 +1,0 @@
-{
-  "name": "KosztPożyczek",
-  "description": "Informacyjne zestawienie i porównanie parametrów pozabankowych pożyczek krótkoterminowych z filtrowaniem, sortowaniem, FAQ i dokumentami prawnymi.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
