@@ -1,0 +1,34 @@
+# KosztPożyczek
+
+> Informacyjne zestawienie 11 pierwszych pożyczek krótkoterminowych 0% (chwilówek) w Polsce: kwoty promocyjne, okresy spłaty, opłaty weryfikacyjne, przykłady kosztów po utracie promocji, lista pośredników i pozycji wykluczonych oraz 110 pytań i odpowiedzi dla 11 firm.
+
+Stan danych: 25.12.2026. Serwis ma wyłącznie charakter informacyjny i nie udziela pożyczek ani porad finansowych. Przyciski "Strona pożyczki" są linkami partnerskimi (`sponsored`); pozostałe linki zewnętrzne mają `rel="nofollow noopener noreferrer"`.
+
+## Główne dokumenty (Markdown i HTML)
+
+- [Porównanie 11 pierwszych pożyczek 0% (Markdown)](index.md): pełna tabela, parametry, koszty, rozbieżności regulaminów, FAQ ogólne i FAQ 11 marek
+- [Porównanie 11 pierwszych pożyczek 0% (HTML)](./): wersja dla użytkowników z filtrowaniem i sortowaniem
+- [Pełny korpus tekstu (llms-full.txt)](llms-full.txt): wszystkie 5 podstron połączonych w jednym pliku tekstowym
+- [Regulamin serwisu (Markdown)](regulamin.md) | [HTML](regulamin/)
+- [Polityka prywatności (RODO) i dane administratora (Markdown)](polityka-prywatnosci.md) | [HTML](polityka-prywatnosci/)
+- [Polityka cookies (Markdown)](polityka-cookies.md) | [HTML](polityka-cookies/)
+- [Kontakt (Markdown)](kontakt.md) | [HTML](kontakt/)
+
+## Marki objęte zestawieniem 0% (11 firm)
+
+- [InstaFin](./#faq-marka-instafin): Pożyczkodawca bezpośredni, 1 100-5 000 zł, do 30 dni, weryfikacja: 0 zł
+- [Feniko](./#faq-marka-feniko): Pożyczkodawca bezpośredni, 300-3 000 zł, 61 dni, weryfikacja: 0 zł
+- [Smart Pożyczka](./#faq-marka-smart-pozyczka): Pożyczkodawca + obsługa przez pośrednika, 2 100-8 000 zł, 65 dni, weryfikacja: 0 zł
+- [Oros](./#faq-marka-oros): Pożyczkodawca z pośrednictwem Fincapital, tylko 7 000 zł, 30 dni, weryfikacja: 0,01 zł
+- [Wonga](./#faq-marka-wonga): Pożyczkodawca bezpośredni, 100-6 000 zł, 61 dni, weryfikacja: 0,10 zł
+- [Pożyczka Plus](./#faq-marka-pozyczka-plus): Pożyczkodawca + pośrednik obsługujący profil/wniosek, 2 100-8 000 zł, 30 dni, weryfikacja: 0 zł
+- [Vivigo](./#faq-marka-vivigo): Pożyczkodawca bezpośredni, 100-5 000 zł, 61 dni, weryfikacja: 0,01 zł
+- [Kuki](./#faq-marka-kuki): Pośrednik + prawny pożyczkodawca Ducatos, tylko 7 000 zł, 30 dni, weryfikacja: 0,01 zł
+- [Finbo](./#faq-marka-finbo): Pośrednik + prawny pożyczkodawca PrimaStar, tylko 7 000 zł, 30 dni, weryfikacja: 0,01 zł
+- [Provident naChwile](./#faq-marka-provident-nachwile): Pożyczkodawca bezpośredni, 500-6 000 zł, 61 dni, weryfikacja: 0 zł
+- [MiLoan](./#faq-marka-miloan): Pożyczkodawca bezpośredni, do 3 000 zł, 30 dni, weryfikacja: 0 zł
+
+## Zasoby techniczne
+
+- [Mapa witryny (sitemap.xml)](sitemap.xml)
+- [Reguły dla robotów (robots.txt)](robots.txt)

@@ -1,5 +1,28 @@
+# UTF-8 dla Markdown i plikow tekstowych (polskie znaki)
+AddDefaultCharset UTF-8
+AddType "text/markdown; charset=UTF-8" .md
+AddType "text/plain; charset=UTF-8" .txt
+
+# Separacja cache dla negocjacji tresci (ludzie dostaja HTML, Accept: text/markdown dostaje .md)
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|md)$">
+    Header append Vary Accept
+  </FilesMatch>
+</IfModule>
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
+
+  # Negocjacja Accept: text/markdown (addytywna i odwracalna - nigdy nie dotyczy Googlebot ani ludzi)
+  RewriteCond %{HTTP_USER_AGENT} !Googlebot [NC]
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteRule ^$ index.md [L,T=text/markdown;charset=UTF-8]
+
+  RewriteCond %{HTTP_USER_AGENT} !Googlebot [NC]
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteRule ^(regulamin|polityka-prywatnosci|polityka-cookies|kontakt)/?$ $1.md [L,T=text/markdown;charset=UTF-8]
+
+  # Standardowy fallback SPA dla brakujacych sciezek
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule . index.html [L]

@@ -1,0 +1,31 @@
+# KosztPożyczek - polityka dostępu dla robotów wyszukiwarek i crawlerów AI
+# Tradycyjne roboty (w tym Googlebot) otrzymują pełny statyczny HTML.
+# Dla crawlerów AI dostępne są czyste lustra Markdown (*.md), llms.txt oraz llms-full.txt.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://twoja-domena.pl/sitemap.xml
+# AI index: https://twoja-domena.pl/llms.txt
+# Full text corpus: https://twoja-domena.pl/llms-full.txt
